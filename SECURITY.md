@@ -10,7 +10,7 @@ Security fixes are applied to the latest code first.
 Please do not open public GitHub issues for security vulnerabilities.
 
 Report vulnerabilities privately by emailing:
-maintainer@example.com
+sharmatejan7@gmail.com
 
 When reporting, include:
 
